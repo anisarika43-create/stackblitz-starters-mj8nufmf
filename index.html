@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anisa Rika</title>
+
+    <style>
+        /* =========================================================================
+           CSS UTAMA WEBSITE
+           ========================================================================= */
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        h3 {
+            margin-top: 20px;
+            padding-left: 30px;
+        }
+
+        p {
+            font-family: sans-serif;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .alamat {
+            background-color: yellow;
+            padding: 5px;
+            display: inline-block;
+        }
+
+        img {
+            width: 300px; 
+            height: auto;
+            display: block;
+            margin-top: 15px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; 
+        }
+
+        /* =========================================================================
+           CSS KHUSUS JAWABAN TEORI (BERWARNA & ADA JARAK)
+           ========================================================================= */
+        .box-teori {
+            margin-top: 60px; /* Jarak jauh dari konten utama */
+            padding: 25px;
+            background-color: #f9f9f9;
+            border-left: 5px solid blue;
+            font-family: sans-serif;
+        }
+
+        .box-teori h2 {
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        .item-soal {
+            margin-bottom: 35px; /* Jarak antar nomor soal */
+        }
+
+        .pertanyaan {
+            font-size: 18px;
+            color: #111;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .jawaban {
+            font-weight: normal;
+            color: #444;
+            line-height: 1.6;
+            display: block;
+            padding-left: 15px;
+        }
+
+        .blok-contoh {
+            background-color: #222;
+            color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin-top: 10px;
+            display: block;
+        }
+
+        /* CLASS WARNA-WARNI UNTUK TEKS TEORI */
+        .warna-biru { color: blue; font-weight: bold; }
+        .warna-kuning { color: #d4af37; font-weight: bold; } 
+        .warna-merah { color: red; font-weight: bold; }
+        .warna-ungu { color: purple; font-weight: bold; }
+        .warna-hijau { color: green; font-weight: bold; }
+    </style>
+</head>
+
+<body class="container">
+
+    <h1>Anisa Rika</h1>
+
+    <h3>Calon Legal Tech / Mahasiswa Universitas Terbuka</h3>
+
+    <p>
+        Saya ingin menjadi <strong>Legal Tech</strong> karena ingin menggabungkan
+        ilmu <strong>hukum</strong> dengan <em>technology</em> agar dapat
+        membantu masyarakat melalui solusi digital.
+    </p>
+
+    <p class="alamat">
+        Alamat: Ds. Dinden 3, Kwadungan, Ngawi, Jawa Timur.
+    </p>
+
+    <div>
+        <h4>Sekolah:</h4>
+        <ol>
+            <li>SDN 2 BADERAN</li>
+            <li>SMPN 2 GENENG</li>
+            <li>SMAN NGAWI</li>
+            <li>Universitas Terbuka</li>
+        </ol>
+    </div>
+
+    <div>
+        <h4>Hobi:</h4>
+        <ul>
+            <li>Ngonten</li>
+            <li>Nonton</li>
+            <li>Mencari sesuatu yang baru</li>
+        </ul>
+    </div>
+
+    <a href="https://www.instagram.com/desain_undangan22?igsh=MTE4dXJxY250MnN3cg==" target="_blank">
+        Instagram Saya
+    </a>
+
+    <br>
+
+    <img src="   " alt="Logo Koda">
+
+    <p>Sudah menerapkan Flexbox.</p>
+
+
+    <div class="box-teori">
+        <h2>Lembar Jawaban Teori - Level 3</h2>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">2. Jelaskan bagian Syntax dari CSS, misal Selector dll.</strong>
+            <span class="jawaban">
+                CSS Syntax terdiri dari 
+                <span class="warna-merah">Selector</span>, 
+                <span class="warna-ungu">Property</span>, dan 
+                <span class="warna-hijau">Value</span>.<br><br>
+                - <strong>Selector:</strong> digunakan untuk memilih elemen HTML yang akan diberi style.<br>
+                - <strong>Property:</strong> adalah atribut yang akan diubah fungsinya.<br>
+                - <strong>Value:</strong> adalah nilai atau ketetapan dari Property.<br><br>
+                Contoh tampilan kodenya:
+                <span class="blok-contoh">
+                    h1 {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;color: <span class="warna-biru">blue</span>;<br>
+                    }<br><br>
+                    h1 = Selector<br>
+                    color = Property<br>
+                    blue = Value
+                </span>
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">3. Apa yang dimaksud CSS Specificity?</strong>
+            <span class="jawaban">
+                <strong>CSS Specificity</strong> adalah aturan keistimewaan yang digunakan browser untuk menentukan aturan/style mana yang paling diprioritaskan untuk dipasang pada suatu elemen apabila ada kode CSS yang bertabrakan.<br><br>
+                Urutan tingkat kekuatannya: <br>
+                <span class="warna-biru">Inline CSS</span> &gt; 
+                <span class="warna-merah">ID Selector</span> &gt; 
+                <span class="warna-ungu">Class Selector</span> &gt; 
+                <span class="warna-hijau">Tag HTML biasa</span>.
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">4. Apa yang dimaksud dengan Responsive Website?</strong>
+            <span class="jawaban">
+                <strong>Responsive Website</strong> adalah konsep pembuatan website supaya tampilannya bisa <span class="warna-biru">menyesuaikan diri secara otomatis</span> dan tetap proporsional saat dibuka di berbagai ukuran layar device, baik itu smartphone/HP, tablet, maupun monitor komputer desktop.
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">5. Apa yang dimaksud CSS Media Queries?</strong>
+            <span class="jawaban">
+                <strong>CSS Media Queries</strong> adalah modul atau fitur andalan CSS untuk membuat website menjadi responsif. Logikanya, kita bisa <span class="warna-ungu">membuat aturan CSS yang berbeda</span> khusus untuk ukuran lebar layar tertentu (misal khusus layar HP di bawah 500px).
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">6. Apa yang dimaksud CSS Flexbox dan Grid? Jelaskan perbedaannya.</strong>
+            <span class="jawaban">
+                - <strong>Flexbox:</strong> sistem tata letak elemen CSS secara <span class="warna-biru">Satu Dimensi</span> (hanya fokus mengatur baris saja ATAU kolom saja).<br>
+                - <strong>Grid:</strong> sistem tata letak elemen CSS secara <span class="warna-hijau">Dua Dimensi</span> (mengatur baris DAN kolom secara bersamaan).<br><br>
+                <strong>Perbedaannya:</strong> Flexbox mengatur satu arah layout, sedangkan Grid mengatur dua arah layout sekaligus secara kompleks.
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">7. Apa yang dimaksud dengan Bootstrap?</strong>
+            <span class="jawaban">
+                <strong>Bootstrap</strong> adalah <span class="warna-merah">Framework CSS</span> gratis yang sangat populer untuk mempercepat pembuatan website modern dan responsif karena sudah menyediakan kode-kode UI siap pakai (seperti tombol, navbar, form) tanpa kita harus coding CSS dari nol lagi.
+            </span>
+        </div>
+
+        <div class="item-soal">
+            <strong class="pertanyaan">8. Bonus</strong>
+            <span class="jawaban">
+                Di dalam halaman web ini, saya sudah berhasil mempraktikkan ilmu <strong>Flexbox</strong> pada bagian biodata dengan memasukkan kombinasi kode berikut:
+                <span class="blok-contoh">
+                    display: <span class="warna-biru">flex</span>;<br>
+                    flex-direction: <span class="warna-ungu">column</span>;
+                </span>
+            </span>
+        </div>
+    </div>
+
+</body>
+</html>
